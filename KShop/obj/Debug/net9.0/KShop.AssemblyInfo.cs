@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f3ff3b640ed335dfd7a29206849220d20d6136c")]
 [assembly: System.Reflection.AssemblyProductAttribute("KShop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
